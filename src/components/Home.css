@@ -1,0 +1,87 @@
+
+.home-heading{
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+}
+
+.home-para{
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: center;
+
+}
+
+@media (min-width: 768px){
+    .home-text-container{
+        width: 721px;
+        height: 168px;
+        top: 292px;
+        left: 360px;
+        angle: 0 deg;
+        opacity: 1;
+        margin: auto;
+    }
+    .home-heading{
+        font-family: Simplon Norm;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 30px;
+        line-height: 100%;
+        letter-spacing: 1px;
+        text-align: center;
+        vertical-align: middle;
+        text-transform: uppercase;
+    }
+    .home-para{
+        font-family: Simplon Norm;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 18px;
+        line-height: 40px;
+        letter-spacing: 0px;
+        text-align: center;
+    }
+}
+
+.filter-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.filter{
+    font-family: Simplon Norm;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.filter-dropdown{
+    border: none;
+    text-align: center;
+    font-family: Simplon Norm;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+}

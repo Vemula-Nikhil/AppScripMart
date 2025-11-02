@@ -1,0 +1,100 @@
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.h-icon{
+    height: 20px;
+    width: 20px;
+    margin-right: 5px;
+}
+
+.logo{
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    vertical-align: middle;
+
+}
+
+.h-mobile{
+    display: flex;
+    align-items: center;
+}
+
+.icons-desktop{
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 767px){
+    .desktop-icon{
+        display: none;
+    }
+    .language-dropdown{
+        display: none;
+    }
+    .desktop-ul{
+        display: none;
+    }
+}
+
+@media (min-width: 768px){
+   .h-mobile{
+        display: none;
+    } 
+    .left-icon{
+        display: none;
+    }
+    .logo{
+        margin-left: 130px;
+    }
+    .h-icon{
+        margin-right: 16px;
+    }
+    .desktop-ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style-type: none;
+    }
+}
+
+.t-list{
+    height: 24px;
+    opacity: 1;
+    font-family: Simplon Norm;
+    font-weight: 700;
+    font-style: Simplon Norm;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    vertical-align: middle;
+    color: #252020;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.home-text{
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #BFC8CD;
+}
+
+.h-text{
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    margin-left: 6px;
+}
